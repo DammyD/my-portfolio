@@ -62,11 +62,11 @@ export const EXPERIENCE = [
 
 export const PROJECTS = [
   {
-    title: "Task audit",
-    desc: "A React Native to-do list app with persistent authentication and per-task payments. Users can create, edit, and delete tasks, with the option to pay for each task using Paystack. The app integrates Supabase for backend services.",
-    tags: ["React Native", "Supabase", "Paystack"],
-    tealTags: ["React Native", "Paystack"],
-    url: "https://expo.dev/accounts/dammyd/projects/task-audit/builds/11d454f9-e0a1-482d-8569-b5f57cc6d415",
+    title: "Naijamart",
+    desc: "An e-commerce platform designed to enable users to browse products and shop online through a user-friendly interface.",
+    tags: ["PHP", "Laravel Blade", "JavaScript"],
+    tealTags: ["PHP", "JavaScript"],
+    url: "https://naijamart.com/",
   },
   {
     title: "Movie Collection Dashboard",
