@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from "react";
 import { motion, useInView, AnimatePresence } from "framer-motion";
-import FallingPattern from "./FallingPattern";
+import MotionGrid from "./MotionGrid";
 import { NAV_LINKS, EXPERIENCE, PROJECTS, ARTICLES } from "./data";
 import "./App.css";
 
@@ -202,15 +202,9 @@ function App() {
 
   return (
     <>
-      {/* 21st.dev FallingPattern background */}
+      {/* 21st.dev MotionGrid background */}
       <div className="falling-bg">
-        <FallingPattern
-          color="rgba(124,106,247,0.55)"
-          backgroundColor="#09090f"
-          duration={120}
-          blurIntensity="1em"
-          density={1.1}
-        />
+        <MotionGrid />
       </div>
 
       <div className="wrapper">
@@ -244,7 +238,7 @@ function App() {
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.6, delay: 0.35 }}
             >
-              I build accessible, pixel-perfect digital experiences for the web.
+              I turn designs into accessible, responsive web experiences.
             </motion.p>
 
             {/* Nav */}
@@ -331,31 +325,28 @@ function App() {
             <SectionLabel>About</SectionLabel>
             <motion.div className="about-text" variants={fadeUp}>
               <p>
-                I'm a frontend developer with a specialty in building{" "}
-                <strong>pixel-perfect, responsive interfaces</strong> — focused
-                on clean code, great UX, and performance-first web applications.
+                I'm a frontend developer with over two years' experience building web
+                applications with <strong>React, Next.js and TypeScript</strong>.
               </p>
               <p>
-                Currently working at <strong>KudiCore</strong>, where I
-                translate Figma designs into production-ready interfaces using
-                PHP, Laravel, and modern frontend stacks. I care deeply about
-                the details — from performance to accessibility.
+                At <strong>KudiCore</strong>, I work on a multi-tenant admin dashboard used
+                by five organizations, translated Figma designs into <strong>responsive, production-ready user interfaces</strong>. I also optimised an e-commerce site, raising its
+                desktop performance score from <strong>31 to 76</strong>.
               </p>
               <p>
-                Previously, I worked across startup and training environments,
-                including <strong>Flypro.io</strong> and{" "}
-                <strong>Trameter Inc.</strong>, where I translated UI designs
-                into responsive, production-ready interfaces, restructured
-                application layouts, and collaborated closely with senior
-                developers to build reusable frontend components. During my time
-                at the <strong>Stutern Accelerator Program</strong>, I also
-                mentored fellow learners in frontend fundamentals and team
-                collaboration.
+                Before that, I turned Figma designs into responsive interfaces at{" "}
+                <strong>Trameter Inc.</strong>, on freelance work and at{" "}
+                <strong>Flypro.io</strong>.
               </p>
               <p>
-                When I'm not pushing pixels, I'm exploring open-source tools,
+                I recently built an inventory system for a small fashion business, and I'm
+                completing AI-Powered Full-Stack Engineering training at AltSchool Africa.
+                Based in <strong>Lagos, Nigeria</strong>.
+              </p>
+              <p>
+                When I'm not pushing code, I'm exploring open-source tools,
                 writing about web development, or experimenting with new CSS
-                techniques. Based in <strong>Lagos, Nigeria</strong>.
+                techniques.
               </p>
             </motion.div>
           </AnimatedSection>
@@ -424,7 +415,7 @@ function App() {
                 target="_blank"
                 rel="noopener noreferrer"
               >
-                by yours truly © 2026,
+                by DammyD &copy; 2026,
               </a>{" "}
               Lagos, Nigeria.
             </p>

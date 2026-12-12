@@ -13,6 +13,8 @@ export const EXPERIENCE = [
     url: null,
     desc: "Build and maintain production-ready web applications using PHP and Laravel. Translate Figma designs into responsive, pixel-perfect interfaces, and run performance audits to improve PageSpeed scores.",
     tags: [
+      "React",
+      "Next.js",
       "PHP",
       "Laravel",
       "JavaScript",
@@ -20,34 +22,24 @@ export const EXPERIENCE = [
       "Performance",
       "Accessibility",
     ],
-    tealTags: ["Figma", "Performance", "Accessibility"],
+    tealTags: ["React", "Figma", "Performance", "Accessibility"],
   },
   {
-    date: "Apr 2025",
-    title: "Frontend Developer",
-    company: "Flypro.io",
-    url: null,
-    desc: "Restructured application layouts and translated Figma/UI designs into pixel-perfect, responsive interfaces. Collaborated with designers and developers to ensure consistent UI and functionality.",
-    tags: ["React", "CSS", "Figma"],
-    tealTags: ["Figma"],
-  },
-  {
-    date: "Feb 2025 — Mar 2025",
-    title: "Frontend Developer (Freelance)",
-    company: "Contract",
-    url: null,
-    desc: "Designed and developed a user-friendly financial web application with intuitive navigation. Implemented responsive layouts and accessibility best practices to improve usability.",
-    tags: ["React", "CSS", "Accessibility"],
-    tealTags: ["Accessibility"],
+    date: "Feb 2025 – May 2025",
+    title: "Frontend Developer (Freelance and Contract)",
+    company: "Freelance & Flypro.io",
+    desc: "Translated Figma designs into responsive, interactive interfaces on a short freelance project and a contract with Flypro.io.",
+    tags: ["React", "Figma", "Responsive UI"],
+    tealTags: ["React"],
   },
   {
     date: "Apr 2024 — Jan 2025",
     title: "Frontend Developer Intern",
     company: "Trameter Inc.",
     url: null,
-    desc: "Translated UI/UX designs into responsive, production-ready frontend components. Built pixel-perfect, reusable UI components following frontend best practices, and participated in code reviews.",
+    desc: "Translated Figma designs into responsive, production-ready frontend components. Built reusable UI components following frontend best practices, and participated in code reviews.",
     tags: ["HTML", "CSS", "JavaScript", "Code Review"],
-    tealTags: ["Code Review"],
+    tealTags: ["HTML", "Code Review"],
   },
   {
     date: "Oct 2022 — Jun 2023",
@@ -61,6 +53,13 @@ export const EXPERIENCE = [
 ];
 
 export const PROJECTS = [
+    {
+    title: "Inventory Management System",
+    desc: "A stock and order system for a small footwear and fashion business that sells through WhatsApp, with size and color variants, substitutions, sales reports and staff roles.",
+    tags: ["Next.js", "TypeScript", "Prisma", "PostgreSQL"],
+    tealTags: ["Next.js", "TypeScript"],
+    url: "https://benevolent-griffin-70dc90.netlify.app/",
+  },
   {
     title: "Naijamart",
     desc: "An e-commerce platform designed to enable users to browse products and shop online through a user-friendly interface.",
@@ -69,34 +68,15 @@ export const PROJECTS = [
     url: "https://naijamart.com/",
   },
   {
-    title: "Movie Collection Dashboard",
-    desc: "A responsive React dashboard to browse, search, filter, and manage a movie collection using the TMDB API. Includes a statistics dashboard with data visualization for collection insights.",
-    tags: ["React", "TMDB API", "Data Viz"],
-    tealTags: ["TMDB API"],
-    url: "https://stupendous-salmiakki-3367ac.netlify.app/",
-  },
-  {
     title: "Weather Forecast Application",
     desc: "Displays real-time weather conditions, hourly forecasts, and 7-day forecasts for any location. Integrates the Open-Meteo API to surface humidity, wind speed, and precipitation data.",
     tags: ["JavaScript", "Open-Meteo API", "Responsive"],
     tealTags: ["Open-Meteo API"],
     url: "https://scamp-weather-forecast-app.netlify.app/",
   },
-  {
-    title: "Candidate Interview App",
-    desc: "An interactive interview simulation platform inspired by real-life technical interview processes. Built with Next.js, TypeScript, and Firebase to help candidates practice interviews based on selected professional fields.",
-    tags: ["Next.js", "TypeScript", "Firebase", "CSS"],
-    tealTags: ["Firebase"],
-    url: "https://candidate-interview-lbvn5rzb0-dammyds-projects.vercel.app/",
-  },
 ];
 
 export const ARTICLES = [
-  {
-    date: "Feb 2022",
-    title: "Things to know when starting out your coding journey",
-    url: "https://medium.com/@ibukunoluwadawodu/things-to-know-when-starting-out-your-coding-journey-b65157403f16",
-  },
   {
     date: "Nov 2022",
     title: "What happens when you type a URL in the browser and press enter?",
@@ -111,5 +91,10 @@ export const ARTICLES = [
     date: "Aug 2023",
     title: "Optimizing Frontend Performance for an Exceptional User Experience",
     url: "https://dammyd.hashnode.dev/optimizing-frontend-performance-for-an-exceptional-user-experience",
+  },
+  {
+    date: "Mar 2023",
+    title: "HTML tips every beginner needs to know for a stunning website",
+    url: "https://medium.com/@ibukunoluwadawodu/html-tips-every-beginner-needs-to-know-for-a-stunning-website-3947e36041ce",
   },
 ];
