@@ -372,10 +372,40 @@ a { color: inherit; }
   gap: 8px;
 }
 
+.proj-title a,
+.proj-title a:hover,
+.proj-title a:focus,
+.proj-title a:active,
+.proj-title a:visited {
+  text-decoration: none;
+}
+
+.proj-title a {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: inherit;
+  transition: color 0.2s;
+}
+
+.proj-title a:hover { color: var(--accent2); }
+
+.proj-title a:hover .proj-arrow {
+  color: var(--accent2);
+  transform: translate(2px, -2px);
+}
+
+.proj-title a:focus-visible {
+  outline: 2px solid var(--accent2);
+  outline-offset: 4px;
+  border-radius: 4px;
+}
+
 .proj-arrow {
+  display: inline-block;
   font-size: 12px;
   color: var(--muted2);
-  transition: color 0.2s;
+  transition: color 0.2s, transform 0.2s;
 }
 
 .project-card:hover .proj-arrow { color: var(--accent2); }
@@ -468,8 +498,8 @@ a { color: inherit; }
    RESPONSIVE — MOBILE  (≤ 768px)
    ════════════════════════════════════════════════════════════ */
 @media (max-width: 768px) {
-  /* Kill the pattern on mobile — saves battery */
-  .falling-bg { display: none; }
+  /* Keep the grid on mobile but freeze it, saves battery */
+.falling-bg .motion-grid__lines { animation: none; }
 
   .wrapper {
     grid-template-columns: 1fr;
@@ -485,7 +515,7 @@ a { color: inherit; }
 
   .hero-tagline { max-width: 100%; }
 
-  /* Nav stays vertical on mobile — just smaller */
+  /* Nav stays vertical on mobile, just smaller */
   .nav { gap: 0; margin-bottom: 0; }
 
   .nav-link { padding: 8px 0; }
@@ -516,4 +546,11 @@ a { color: inherit; }
 
   .article-item { flex-direction: column; align-items: flex-start; gap: 4px; }
   .article-date { min-width: unset; }
+}
+
+/* ════════════════════════════════════════════════════════════
+   REDUCED MOTION
+   ════════════════════════════════════════════════════════════ */
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
 }

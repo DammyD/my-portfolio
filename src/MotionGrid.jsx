@@ -28,7 +28,7 @@ function MotionGrid({
   speed = "7s",
   purple = "124, 106, 247",
   teal = "20, 184, 166",
-  opacity = 0.12,
+  opacity = 0.15,
   backgroundColor = "#09090f",
 }) {
   const stripes = (angle, color) =>

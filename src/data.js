@@ -53,7 +53,14 @@ export const EXPERIENCE = [
 ];
 
 export const PROJECTS = [
-    {
+  {
+    title: "Food and Cafe Finder",
+    desc: "Find cafes, restaurants and fast food places in Lagos and Ogun State on a map, with search, filters and a page for every place.",
+    tags: ["Next.js", "TypeScript", "Leaflet", "OpenStreetMap"],
+    tealTags: ["Leaflet", "OpenStreetMap"],
+    url: "https://cafe-food-finder.netlify.app/",
+  },
+  {
     title: "Inventory Management System",
     desc: "A stock and order system for a small footwear and fashion business that sells through WhatsApp, with size and color variants, substitutions, sales reports and staff roles.",
     tags: ["Next.js", "TypeScript", "Prisma", "PostgreSQL"],

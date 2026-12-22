@@ -124,8 +124,10 @@ function ProjectCard({ item, index }) {
       whileHover={{ y: -3, transition: { duration: 0.2 } }}
     >
       <div className="proj-title">
-        {item.title}
-        <span className="proj-arrow">↗</span>
+        <a href={item.url} target="_blank" rel="noopener noreferrer">
+          {item.title}
+          <span className="proj-arrow">↗</span>
+        </a>
       </div>
       <p className="proj-desc">{item.desc}</p>
       <div className="tags" style={{ marginBottom: "16px" }}>
